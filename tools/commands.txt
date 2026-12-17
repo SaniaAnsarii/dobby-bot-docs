@@ -1,0 +1,908 @@
+🐶 Dobby Commands
+Every category is kept separate. Each line shows the exact command format.
+<value> = required • [value] = optional
+Short aliases are shown beside commands (example: &tp 12 BEM).
+Use &help <category> for one category or &help <command> for an explanation and example. If a command has the same name as a category, use &help command <command>.
+🐶 General — Member Commands
+&help [command_name] — Show commands you can use, or detailed usage for one command.
+&helpall — List all commands available to you without choosing a section.
+&inviteinfo [member] — Show invite information. Example: &inviteinfo @Member
+&level [member] — Show your level/rank, or another member's level/rank. Example: &level @Member
+&ping — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&ticket — Show ticket instructions and available ticket commands. Example: &ticket
+&valids [member]  • aliases: &valid — Show your full profile including valids. Example: &valids @Member
+👤 Profile — Member Commands
+&profile [member]  • aliases: &stats, &userprofile — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+💰 Economy — Member Commands
+&balance [member]  • aliases: &bal, &wallet — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&daily — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&deposit <amount>  • aliases: &dep — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&economyhelp — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&econstats [member]  • aliases: &economystats — Show detailed economy activity statistics for yourself or a member.
+&pay <member> <amount>  • aliases: &give — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&salarylist — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+💰 Economy — Member Commands (2)
+&skipcooldown <action>  • aliases: &cooldownskip — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&trackwallet <member>  • aliases: &wallettrack — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&withdraw <amount>  • aliases: &with — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&work — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+🛒 Shop — Member Commands
+&buy <item_query> [quantity=1] — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&giftitem <arguments>  • aliases: &itemgift — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&inventory [member_query]  • aliases: &inv, &items — Show your inventory, or another member's inventory.
+&mycolors  • aliases: &premiumcolors, &changecolor, &mycolor — Only buyers with an active purchased color/custom role can recolor it.
+&shop — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&shopmute <target> <duration> — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&shoprename <order_id> <new_name>  • aliases: &premiumrename — Rename your own pending premium-role order. Example: &shoprename 8 Blue Dragon
+🛒 Shop — Member Commands (2)
+&use [item_query] — Use an owned shop item. Multi-word names work with or without quotes.
+🎲 Gambling — Member Commands
+&blackjack <bet>  • aliases: &bj, &jackblack — Interactive coin Blackjack: Hit, Stand, Double Down.
+&blackjackpractice  • aliases: &bjpractice — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&flip <bet>  • aliases: &coinflip, &cf — Bet wallet coins on a coin flip. Heads is the default choice.
+&higherlower  • aliases: &higher, &hl — Guess higher/lower; cash out before missing. &higherlower
+&slots  • aliases: &slot — Free slot spin, no bets/deductions. &slots
+&spin — Spin once per UTC calendar day for a free coin reward. Usage: &spin
+Page 1/19 • Select another section or use the page buttons
+🐶 Dobby Commands — Continued
+🎮 Games — Member Commands
+&addpic landmark Burj Khalifa (+ JPG/WebP photo attached, admin)  • aliases: &addgamepic, &addphoto — Admin: &addpic landmark Burj Khalifa + attach one real JPG/WebP photo.
+&amphibian [1-30 rounds]  • aliases: &guessamphibian — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&animal [1-30 rounds]  • aliases: &guessanimal — Guess the picture online: &animal [1-30 rounds].
+&anime [1-30 rounds]  • aliases: &guessanime — Guess the picture online: &anime [1-30 rounds].
+&armwrestle [member] — Arm wrestle another member. Example: &armwrestle @Member
+&bhabhi  • aliases: &thulla — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&bird [1-30 rounds]  • aliases: &guessbird — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+🎮 Games — Member Commands (2)
+&buttonrace [member] — Button race against another member. Example: &buttonrace @Member
+&capital [1-30 rounds]  • aliases: &guesscapital — Guess the capital city from registered photos. Play 1–30 rounds; 20 coins per correct answer. Alias: &guesscapital.
+&car [1-30 rounds]  • aliases: &guesscar — Guess the picture online: &car [1-30 rounds].
+&cardextrastop — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&cardhighlow — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&cardpairstop — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&cardsevens — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+🎮 Games — Member Commands (3)
+&cardshowdownstop — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&cardtrickstop — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&cardwar — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&celebrity / &personality [1-30 rounds]  • aliases: &guesscelebrity, &personality, &guesspersonality — Guess the picture online: &celebrity [1-30 rounds].
+&challenge [member] — Challenge another member to a random battle. Example: &challenge @Member
+&cheat  • aliases: &bluff — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&city [1-30 rounds]  • aliases: &guesscity — Guess the picture online: &city [1-30 rounds].
+&coinbattle [member] — Flip a coin battle against a member. Example: &coinbattle @Member
+🎮 Games — Member Commands (4)
+&connect4 @Member  • aliases: &c4, &connectfour — Challenge someone to Connect Four. &connect4 @Member (250 winner coins).
+&country [1-30 rounds]  • aliases: &guesscountry — Guess the picture online: &country [1-30 rounds].
+&crazy8 — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&dancebattle [member] — Have a dance battle. Example: &dancebattle @Member
+&dare — Get a safe silly dare. Example: &dare
+&deal  • aliases: &dealornodeal — Choose cases and accept/decline banker offers. &deal
+&dobyfight [member] — Challenge Doby to fight a member. Example: &dobyfight @Member
+&duel [member] [stake] — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&duel accept <challenger> — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+🎮 Games — Member Commands (5)
+&duel decline <challenger> — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&extracardstop — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&fish [plain|worm|shiny|golden]  • aliases: &fishing, &cast — Cast every 5 seconds. Optional: &fish worm|shiny|golden|plain.
+&fishlures  • aliases: &lures, &fishinglures — Show available lure options, public shop IDs, inventory and equipped lure.
+&flag [countries|territories] [continent] [rounds|endless]  • aliases: &guessflag, &flagquiz — Guess one modern flag, or select a type, continent and number of rounds.
+&flaghard [rounds|endless]  • aliases: &hardflag, &historicalflag, &dflag — Historical flags: one by default, or &flaghard 10 / &flaghard endless.
+&flagstop  • aliases: &endflag, &stopflag, &flagend — Stop the flag game in this channel (starter or server admin only).
+Page 2/19 • Select another section or use the page buttons
+🐶 Dobby Commands — Continued
+🎮 Games — Member Commands (6)
+&football [1-30 rounds]  • aliases: &footballer, &guessfootball — Guess the football from registered images (1–30 rounds).
+&gamestop  • aliases: &endgame, &stopgame — Stop a game in this channel: session starter or Dobby admin. &gamestop
+&gofish — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&guessnumber — Open a channel guess-the-number round. Example: &guessnumber
+&hearts — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&horserace  • aliases: &horses — Open a 30s horse race lobby (2-6 players). &horserace
+&hotseat [member] — Put a member in the hot seat. Example: &hotseat @Member
+&insect [1-30 rounds]  • aliases: &guessinsect — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+🎮 Games — Member Commands (7)
+&landmark [1-30 rounds]  • aliases: &guesslandmark — Guess a landmark from a live internet photo. &landmark [1-30 rounds].
+&logo [1-30 rounds]  • aliases: &guesslogo — Guess the pictured brand logo. &logo [1-30 rounds] (20 coins/round).
+&mafia (5-12 players) — Secret-role Mafia; 5–12 players. &mafia
+&mammal [1-30 rounds]  • aliases: &guessmammal — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&marine [1-30 rounds]  • aliases: &marineanimal, &guessmarine — Guess the marine from registered images (1–30 rounds).
+&mathrace [member] — Race to answer a math problem. Example: &mathrace @Member
+&movie [1-30 rounds]  • aliases: &guessmovie — Guess a movie from an online picture. &movie [1-30 rounds].
+&nature [1-30 rounds]  • aliases: &naturalwonder, &guessnature — Guess the nature from registered images (1–30 rounds).
+&neverhaveiever — Get a Never Have I Ever prompt. Example: &neverhaveiever
+🎮 Games — Member Commands (8)
+&oldmaid — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&painting [1-30 rounds]  • aliases: &art, &guesspainting — Guess the painting from registered images (1–30 rounds).
+&photostatus (approved real-photo counts)  • aliases: &picturestatus, &photocount — Count usable admin-approved real photographs per game.
+&poker — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&president — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&question — Get a random conversation question. Example: &question
+&quickdraw [member] — Button quickdraw race. Example: &quickdraw @Member
+&race [member] — Race another member. Example: &race @Member
+&reactionrace [member] — Button reaction race. Example: &reactionrace @Member
+🎮 Games — Member Commands (9)
+&reptile [1-30 rounds]  • aliases: &guessreptile — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&roastbattle [member] — Have a roast battle. Example: &roastbattle @Member
+&rodent [1-30 rounds]  • aliases: &guessrodent — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&rps [member] — Play rock-paper-scissors against another member. Example: &rps @Member
+&rummy — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&rummystop — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&scramble [1-30 rounds]  • aliases: &wordscramble — Unscramble a word within 20 seconds. &scramble [1-30 rounds].
+&series [1-30 rounds]  • aliases: &guessseries, &tvseries, &guesstv — Guess the television series from a picture.
+🎮 Games — Member Commands (10)
+&setpic (reply to game image + attach real JPG/WebP, admin)  • aliases: &replacepic — Admin: reply to a tracked game picture, attach a real photo, &setpic.
+&skribbl [1-10 rounds]  • aliases: &skribble — Draw on an 8x8 Discord pixel canvas; friends guess in chat. &skribbl [1-10]
+&solitaire — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&spades — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&spider [1-30 rounds]  • aliases: &guessspider — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&staringcontest [member] — Start a staring contest. Example: &staringcontest @Member
+&teenpatti — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+Page 3/19 • Select another section or use the page buttons
+🐶 Dobby Commands — Continued
+🎮 Games — Member Commands (11)
+&treasure (6 digs)  • aliases: &treasurehunt — Six hidden treasure digs, free to play. &treasure
+&trivia — Open a channel trivia round. Example: &trivia
+&triviabattle [1-20 rounds]  • aliases: &quizbattle — Multiplayer quiz with buttons. &triviabattle [1-20 rounds]
+&truth — Get a truth question. Example: &truth
+&truthdare  • aliases: &tod — Family-friendly Truth or Dare prompts, with pass button. &truthdare
+&ttt @Member  • aliases: &tictactoe — Challenge someone to 3x3 Tic-Tac-Toe. &ttt @Member (150 winner coins).
+&typefast [member] — Race to type a word first. Example: &typefast @Member
+&uno (2-6 players) — UNO with private hands and button controls; 2–6 players. &uno
+&videogame [1-30 rounds]  • aliases: &guessvideogame, &guessgame — Guess the picture online: &videogame [1-30 rounds].
+🎮 Games — Member Commands (12)
+&wordle — unlimited players, starter approves newcomers once per game — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&wordlestop — starter/admin ends game — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&wrongpic (reply to Dobby game image, admin)  • aliases: &badpic — Admin: reply to Dobby's game image with &wrongpic to block it.
+&wyr — Get a Would You Rather question. Example: &wyr
+🔒 Robbery & Protection — Member Commands
+&jail — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&revenge — Show recent successful robberies against you (informational only).
+&rob @Member — Attempt to steal 25–60% of a target wallet, subject to protection.
+&robsettings — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+🎯 Bounty & Hitman — Member Commands
+&acceptbounty 2 — Reserve an open kill bounty by its listed number; kill within 12 hours or face a funded penalty bounty.
+&bkill @Member — Eliminate your accepted bounty target using a dedicated bounty GIF.
+&bounties — Show active fun bounties. Example: &bounties
+&claimbounty 2 — Collect your accepted kill bounty by number after using &bkill on the target. Numbers with # and member mentions also wo
+&hitman [@Member] — Show completed game bounties and coins earned by a hunter.
+&killbounty @Member <amount> [reason] — Reserve coins for a game bounty with optional reason.
+&robbounty [@Member] [amount] — List, check or place robbery bounties; successful eligible robbers collect minus 5% fee.
+&robbounty add @Member <amount> — Place an escrowed robbery bounty of 100 to 100,000 coins.
+🎭 Fun & Interactions — Member Commands
+&achievements [member] — Show battle achievements. Example: &achievements @Member
+&annoy [member] — Use annoy on another member. Example: &annoy @Member
+&applaud [member] — Use applaud on another member. Example: &applaud @Member
+&arrest [member] — Use arrest on another member. Example: &arrest @Member
+&askdoby [question] — Ask Doby a yes/no-ish question. Example: &askdoby Will I win?
+&banish [member] — Use banish on another member. Example: &banish @Member
+&battlestats [member] — Show all saved fun battle stats. Example: &battlestats @Member
+&beg [member] — Use beg on another member. Example: &beg @Member
+&bestie [member] — Check bestie score. Example: &bestie @Member
+&bite [member] — Bite another member. Example: &bite @Member
+&bless [member] — Use bless on another member. Example: &bless @Member
+&block [member] — Use block on another member. Example: &block @Member
+&blush [member] — Use blush on another member. Example: &blush @Member
+🎭 Fun & Interactions — Member Commands (2)
+&bonk [member] — Bonk another member. Example: &bonk @Member
+&boo [member] — Use boo on another member. Example: &boo @Member
+&boop [member] — Boop another member. Example: &boop @Member
+&bow [member] — Use bow on another member. Example: &bow @Member
+&burn [member] — Use burn on another member. Example: &burn @Member
+&carry [member] — Use carry on another member. Example: &carry @Member
+&celebrate [member] — Use celebrate on another member. Example: &celebrate @Member
+&chaos [member] — Check chaos level. Example: &chaos @Member
+&chase [member] — Use chase on another member. Example: &chase @Member
+&cheer [member] — Use cheer on another member. Example: &cheer @Member
+&chokeslam [member] — Use chokeslam on another member. Example: &chokeslam @Member
+&clap [member] — Use clap on another member. Example: &clap @Member
+&clone [member] — Use clone on another member. Example: &clone @Member
+&coffee [member] — Use coffee on another member. Example: &coffee @Member
+Page 4/19 • Select another section or use the page buttons
+🐶 Dobby Commands — Continued
+🎭 Fun & Interactions — Member Commands (3)
+&comfort [member] — Use comfort on another member. Example: &comfort @Member
+&compatibility [member] — Check compatibility. Example: &compatibility @Member
+&confess [member] — Use confess on another member. Example: &confess @Member
+&counter [member] — Use counter on another member. Example: &counter @Member
+&court [member] — Take a member to Doby court. Example: &court @Member
+&cringe [member] — Use cringe on another member. Example: &cringe @Member
+&crown [member] — Use crown on another member. Example: &crown @Member
+&cry [member] — Cry with another member. Example: &cry @Member
+&cuddle [member] — Cuddle another member. Example: &cuddle @Member
+&curse [member] — Use curse on another member. Example: &curse @Member
+&cute [member] — Check cute level. Example: &cute @Member
+&dailycouple — Pick a playful daily pair. Example: &dailycouple
+&dailyfortune — Get your stable daily fortune. Example: &dailyfortune
+🎭 Fun & Interactions — Member Commands (4)
+&dailyhero — Pick the server's daily hero. Example: &dailyhero
+&dailymenace — Pick the server's daily menace. Example: &dailymenace
+&dailyrival — Pick a playful daily rival pair. Example: &dailyrival
+&dailyroast — Get your stable daily roast. Example: &dailyroast
+&dailyvictim — Pick the server's daily victim. Example: &dailyvictim
+&dance [member] — Dance with another member. Example: &dance @Member
+&danger [member] — Check danger level. Example: &danger @Member
+&deathcause [member] — Generate a silly fictional cause of death. Example: &deathcause @Member
+&dobychoose [options] — Let Doby choose between options separated by |. Example: &dobychoose pizza | burger
+&dobyjudge [member] — Let Doby judge a member. Example: &dobyjudge @Member
+&dobyprotect [member] — Ask Doby to protect a member. Example: &dobyprotect @Member
+&dobyroast [member] — Let Doby give a playful roast. Example: &dobyroast @Member
+🎭 Fun & Interactions — Member Commands (5)
+&dodge [member] — Use dodge on another member. Example: &dodge @Member
+&dropkick [member] — Drop-kick another member. Example: &dropkick @Member
+&duelstats [member] — Show duel wins/losses. Example: &duelstats @Member
+&enemy [member] — Check rivalry score. Example: &enemy @Member
+&escape [member] — Try to escape another member. Example: &escape @Member
+&evil [member] — Check evil level. Example: &evil @Member
+&exorcise [member] — Use exorcise on another member. Example: &exorcise @Member
+&explode [member] — Use explode on another member. Example: &explode @Member
+&facepalm [member] — Facepalm at another member. Example: &facepalm @Member
+&fakeban [member] — Fake-ban someone for fun. Example: &fakeban @Member
+&fakekick [member] — Fake-kick someone for fun. Example: &fakekick @Member
+&fate [member] — Ask Doby about someone's fate. Example: &fate @Member
+&fbi [member] — Call the fake FBI. Example: &fbi @Member
+🎭 Fun & Interactions — Member Commands (6)
+&feed [member] — Use feed on another member. Example: &feed @Member
+&fight [member] — Use fight on another member. Example: &fight @Member
+&fightstats [member] — Show fight wins/losses. Example: &fightstats @Member
+&fine [member] — Issue a fake fine. Example: &fine @Member
+&flex [member] — Use flex on another member. Example: &flex @Member
+&flowers [member] — Use flowers on another member. Example: &flowers @Member
+&fortune [member] — Get a random fortune. Example: &fortune @Member
+&freeze [member] — Use freeze on another member. Example: &freeze @Member
+&friendly [member] — Check friendliness. Example: &friendly @Member
+&friendship [member] — Check friendship score. Example: &friendship @Member
+&funduel [member] — Use duel on another member. Example: &funduel @Member
+&funjail [member]  • aliases: &jailfun — Put another member in Doby's fake fun jail. Example: &funjail @Member
+🎭 Fun & Interactions — Member Commands (7)
+&funrevenge [member] — Get revenge on someone who recently attacked you. Example: &funrevenge @Member
+&funspin [member] — Use spin on another member. Example: &funspin @Member
+&future [member] — Predict a silly future. Example: &future @Member
+&gift [member] — Use gift on another member. Example: &gift @Member
+&handshake [member] — Shake hands with another member. Example: &handshake @Member
+&haunt [member] — Use haunt on another member. Example: &haunt @Member
+&headbutt [member] — Use headbutt on another member. Example: &headbutt @Member
+&heal [member] — Use heal on another member. Example: &heal @Member
+&hero — Pick a random hero. Example: &hero
+&hide [member] — Custom fun interaction created by a server administrator. Mention a member optionally.
+&highfive [member] — High-five another member. Example: &highfive @Member
+&highfive2 [member] — Use highfive2 on another member. Example: &highfive2 @Member
+Page 5/19 • Select another section or use the page buttons
+🐶 Dobby Commands — Continued
+🎭 Fun & Interactions — Member Commands (8)
+&holdhands [member] — Use holdhands on another member. Example: &holdhands @Member
+&hug [member] — Hug another member. Example: &hug @Member
+&hugattack [member] — Use hugattack on another member. Example: &hugattack @Member
+&ignore [member] — Use ignore on another member. Example: &ignore @Member
+&interactions  • aliases: &interaction, &funcommands, &fun — Show Doby's fun interaction commands. Example: &interactions
+&interrogate [member] — Interrogate a member for fun. Example: &interrogate @Member
+&jailm [member] — Custom fun interaction created by a server administrator. Mention a member optionally.
+&job [member] — Generate a silly future job. Example: &job @Member
+&judge [member] — Use judge on another member. Example: &judge @Member
+&karate [member] — Use karate on another member. Example: &karate @Member
+&kick [member] — Literally kick another member as a fun GIF action. Example: &kick @Member
+🎭 Fun & Interactions — Member Commands (9)
+&kidnap [member] — Use kidnap on another member. Example: &kidnap @Member
+&kill [member] — Use a dramatic kill-style anime GIF on another member. Example: &kill @Member
+&kiss [member] — Kiss another member. Example: &kiss @Member
+&laugh [member] — Laugh with another member. Example: &laugh @Member
+&laughat [member] — Laugh at another member. Example: &laughat @Member
+&launch [member] — Use launch on another member. Example: &launch @Member
+&lick [member] — Lick another member. Example: &lick @Member
+&losses [member] — Show total fun battle losses. Example: &losses @Member
+&love [member] — Use love on another member. Example: &love @Member
+&lovecheck [member] — Check a playful love score. Example: &lovecheck @Member
+&loyalty [member] — Check loyalty score. Example: &loyalty @Member
+&luck [member] — Check luck level. Example: &luck @Member
+&luckiest — Pick the luckiest member. Example: &luckiest
+&maincharacter — Pick the main character. Example: &maincharacter
+🎭 Fun & Interactions — Member Commands (10)
+&massage [member] — Use massage on another member. Example: &massage @Member
+&menace — Pick a random menace. Example: &menace
+&meteor [member] — Use meteor on another member. Example: &meteor @Member
+&mindcontrol [member] — Use mindcontrol on another member. Example: &mindcontrol @Member
+&mock [member] — Use mock on another member. Example: &mock @Member
+&npc — Pick the server NPC. Example: &npc
+&nuke [member] — Custom fun interaction created by a server administrator. Mention a member optionally.
+&pat [member] — Pat another member. Example: &pat @Member
+&pet [member] — Use pet on another member. Example: &pet @Member
+&pillowfight [member] — Use pillowfight on another member. Example: &pillowfight @Member
+&point [member] — Use point on another member. Example: &point @Member
+&poke [member] — Poke another member. Example: &poke @Member
+&police [member] — Call the fake Doby police. Example: &police @Member
+🎭 Fun & Interactions — Member Commands (11)
+&portal [member] — Use portal on another member. Example: &portal @Member
+&pray [member] — Use pray on another member. Example: &pray @Member
+&propose [member] — Use propose on another member. Example: &propose @Member
+&protect [member] — Use protect on another member. Example: &protect @Member
+&punch [member] — Punch another member. Example: &punch @Member
+&punish [member] — Custom fun interaction created by a server administrator. Mention a member optionally.
+&randommember — Pick a random member. Example: &randommember
+&rate [member] — Get Doby's random rating. Example: &rate @Member
+&reject [member] — Use reject on another member. Example: &reject @Member
+&revive [member] — Use revive on another member. Example: &revive @Member
+&roast [member] — Use roast on another member. Example: &roast @Member
+&salute [member] — Use salute on another member. Example: &salute @Member
+&scare [member] — Use scare on another member. Example: &scare @Member
+🎭 Fun & Interactions — Member Commands (12)
+&sentence [member] — Give a silly fake sentence. Example: &sentence @Member
+&sharefood [member] — Use sharefood on another member. Example: &sharefood @Member
+&ship [member] — Generate a playful ship score. Example: &ship @Member
+&shoot [member] — Use shoot on another member. Example: &shoot @Member
+&shove [member] — Use shove on another member. Example: &shove @Member
+&simp [member] — Use simp on another member. Example: &simp @Member
+&slam [member] — Use slam on another member. Example: &slam @Member
+&slap [member] — Slap another member. Example: &slap @Member
+&sleepwith [member] — Use sleepwith on another member. Example: &sleepwith @Member
+&smack [member] — Use smack on another member. Example: &smack @Member
+&smart [member] — Check smart level. Example: &smart @Member
+&smite [member] — Use smite on another member. Example: &smite @Member
+&splash [member] — Use splash on another member. Example: &splash @Member
+Page 6/19 • Select another section or use the page buttons
+🐶 Dobby Commands — Continued
+🎭 Fun & Interactions — Member Commands (13)
+&squish [member] — Use squish on another member. Example: &squish @Member
+&stab [member] — Use stab on another member. Example: &stab @Member
+&stalk [member] — Use stalk on another member. Example: &stalk @Member
+&stare [member] — Stare at another member. Example: &stare @Member
+&steal [member] — Use steal on another member. Example: &steal @Member
+&streak [member] — Show current and best battle streak. Example: &streak @Member
+&summon [member] — Use summon on another member. Example: &summon @Member
+&superpower [member] — Generate a superpower. Example: &superpower @Member
+&suplex [member] — Use suplex on another member. Example: &suplex @Member
+&sus [member] — Use sus on another member. Example: &sus @Member
+&suslevel [member] — Check a member's sus level. Example: &suslevel @Member
+&tackle [member] — Use tackle on another member. Example: &tackle @Member
+&tease [member] — Use tease on another member. Example: &tease @Member
+🎭 Fun & Interactions — Member Commands (14)
+&teleport [member] — Use teleport on another member. Example: &teleport @Member
+&throw [member] — Use throw on another member. Example: &throw @Member
+&tickle [member] — Tickle another member. Example: &tickle @Member
+&ticklefight [member] — Use ticklefight on another member. Example: &ticklefight @Member
+&timeoutfake [member] — Give a fake timeout. Example: &timeoutfake @Member
+&title [member] — Generate a random Doby title. Example: &title @Member
+&toxic [member] — Check toxic level. Example: &toxic @Member
+&transform [member] — Use transform on another member. Example: &transform @Member
+&trip [member] — Use trip on another member. Example: &trip @Member
+&trust [member] — Check trust score. Example: &trust @Member
+&tuckin [member] — Use tuckin on another member. Example: &tuckin @Member
+&unluckiest — Pick the unluckiest member. Example: &unluckiest
+&uppercut [member] — Use uppercut on another member. Example: &uppercut @Member
+🎭 Fun & Interactions — Member Commands (15)
+&vanish [member] — Use vanish on another member. Example: &vanish @Member
+&victim — Pick a random victim. Example: &victim
+&villain [member] — Check villain level. Example: &villain @Member
+&villainname [member] — Generate a villain name. Example: &villainname @Member
+&wake [member] — Use wake on another member. Example: &wake @Member
+&wanted [member] — Generate a fake wanted level. Example: &wanted @Member
+&wave [member] — Wave at another member. Example: &wave @Member
+&waveat [member] — Use waveat on another member. Example: &waveat @Member
+&wink [member] — Wink at another member. Example: &wink @Member
+&wins [member] — Show total fun battle wins. Example: &wins @Member
+&wrestle [member] — Use wrestle on another member. Example: &wrestle @Member
+&yeet [member] — Use yeet on another member. Example: &yeet @Member
+&zap [member] — Use zap on another member. Example: &zap @Member
+💬 Message Activity — Member Commands
+&messages [member]  • aliases: &msgcount, &messagecount — Show your or another member’s message counts: today (UTC), last 7, 30, 365 days and all time.
+🎉 Giveaways — Member Commands
+&gawardall <giveaway_id>  • aliases: &gaa — Award every remaining saved participant of an already-ended giveaway.
+&gchannel — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&ghelp — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&ginfo <value> — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&glist [status] — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&gmanager — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&gstats [member] — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+🎉 Giveaways — Member Commands (2)
+&gtemplate — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&gtemplate list — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&gwinners [member] — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&winnerlb100  • aliases: &top100winners, &winners100, &giveawaywinners100 — Show the all-time Top 100 giveaway winners. Example: &winnerlb100
+🧰 Tool Giveaways — Member Commands
+&donations [member] — Show posted Big Giveaway sets by donor.
+&mytools  • aliases: &mt — Check your own saved tool claims and collection deadlines privately.
+Page 7/19 • Select another section or use the page buttons
+🐶 Dobby Commands — Continued
+🏆 Leaderboards — Member Commands
+&battlelb — Show the overall fun battle leaderboard. Example: &battlelb
+&cardextralb — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&cardlb — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&cardpairlb — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&cardshowdownlb — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&cardtricklb — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&connect4lb  • aliases: &c4lb — Connect Four winners.
+&donationlb [period=all]  • aliases: &donlb — Rank Big Giveaway hosts by posted sets: all, weekly, monthly, BEM, SEM or LEM.
+&duellb — Show the duel leaderboard. Example: &duellb
+🏆 Leaderboards — Member Commands (2)
+&extracardlb — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&familylb  • aliases: &marrylb, &questlb, &huglb, &kisslb, &lovelb, &funlb — View social and quest leaderboards.
+&fightlb — Show the fight leaderboard. Example: &fightlb
+&fishlb  • aliases: &fishtop, &fishleaderboard — Show the anglers with the most successful fish catches in this server.
+&flaglb [wins|modern|hard]  • aliases: &flagslb, &flagleaderboard, &flagtop — Per-server leaderboard: &flaglb [modern|hard] [wins].
+&gamelb [game|all]  • aliases: &arcadelb, &gameslb — See server game wins & lifetime rewards. &gamelb [logo|scramble|movie|landmark|ttt|connect4|horserace|all]
+&giveawaylb [limit=10]  • aliases: &gvlb, &giveawayleaderboard, &tophosts, &giveawayhosts — Show the all-time members who hosted the most giveaways. Use 1-100. Example: &giveawaylb 100
+&helplb — Show every available leaderboard and ranking command.
+🏆 Leaderboards — Member Commands (3)
+&hitmanlb — Rank hunters by completed game bounties, then earnings, including Dobby.
+&horseracelb  • aliases: &horselb — Horse Racing winners.
+&invitelb [limit=100]  • aliases: &inviteleaderboard, &ilb, &invitestop — Show the server invite leaderboard.
+&jaillb  • aliases: &jailleaderboard, &topjail, &jailtop — Rank members by the number of times they were jailed after robberies.
+&landmarklb — Guess the Landmark leaderboard.
+&leaderboard  • aliases: &lb, &top, &combinedlb — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&levellb  • aliases: &levelleaderboard, &toplevel — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&logolb — Logo game leaderboard.
+&movielb — Guess the Movie leaderboard.
+🏆 Leaderboards — Member Commands (4)
+&msglb [period=all] [page=1]  • aliases: &messagelb, &messageslb, &mesglb — Rank members by messages (alias &mesglb): &msglb [daily|weekly|monthly|yearly|all] [page]. Daily uses UTC; other periods
+&myrank  • aliases: &personalrank, &position — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&pvplb [game=all] — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&quizlb [period=all] — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&rank [member]  • aliases: &memberrank — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&scramblelb — Word Scramble leaderboard.
+&stealingbundlelb — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+🏆 Leaderboards — Member Commands (5)
+&suggestionleaderboard  • aliases: &suggestlb — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&topearners  • aliases: &earners, &earnlb — Show members who earned the most from Doby economy activities.
+&topgamblers  • aliases: &gamblers, &gamblelb — Show gambling activity, wagered coins, profit earned, and balance.
+&topgivers  • aliases: &givers, &giftlb — Show members who sent the most money to other members.
+&toprobbers  • aliases: &robbers, &roblb — Show members with the most successful robberies and money stolen.
+&toptargets  • aliases: &target, &targets, &targetlb, &topwallets, &walletlb — Show up to 100 members with the most coins currently in their wallet.
+&topvictims  • aliases: &mostrobbed, &robbedlb — Show members who have been successfully robbed the most.
+&topworkers  • aliases: &workers, &worklb — Show members who earned the most from work.
+Page 8/19 • Select another section or use the page buttons
+🐶 Dobby Commands — Continued
+🏆 Leaderboards — Member Commands (6)
+&traderlb [trader]  • aliases: &clientlb — Public trader client leaderboard: &traderlb [@Trader]
+&tttlb — Tic-Tac-Toe winners.
+&validslb  • aliases: &validleaderboard, &validsleaderboard, &topvalids — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&wealthlb  • aliases: &moneylb, &rich — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&winnerlb [limit=10]  • aliases: &winnerslb, &giveawaywinnerlb, &topwinners, &giveawaywinners — Show the all-time members who won the most giveaways. Use 1-100. Example: &winnerlb 100
+&wordlelb — Wordle wins since restart — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&xplb  • aliases: &xpleaderboard, &topxp — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+🎮 Game Channels — Member Commands
+&gamechannel add|remove|list|clear [#channel]  • aliases: &gamechannels, &gameschannel — Show approved channels for Dobby games. Example: &gamechannel
+&gamechannel list — List all approved game channels.
+🎞️ GIF Management — Member Commands
+&gifmode <action>  • aliases: &giffmode — Show whether an action uses custom GIFs or fallback. Example: &gifmode arrest
+&listgiff <action>  • aliases: &listgif, &giffs — List saved GIFs, including bounty_complete (bounty kill).
+🌾 Hay Day Post Builder — Member Commands
+&post — Where members can create or edit Hay Day posts.
+🤝 Trade History — Member Commands
+&tradeadd [partner] [details] — Propose a trade: &tradeadd @Partner 10 Bolts | 5000 coins | optional note
+&tradecancel <trade_id> — Cancel your pending trade: &tradecancel 123
+&tradeconfirm <trade_id> — Confirm a proposed trade: &tradeconfirm 123
+&tradedecline <trade_id> — Decline a proposed trade: &tradedecline 123
+&tradepending — List your pending trades and their IDs: &tradepending
+&trades [member] [page=1]  • aliases: &tradehistory — View confirmed trade history: &trades [@Member] [page]
+&tradestats [member] — Show completed trades, partners, and last 30 days: &tradestats [@Member]
+&tradeview <trade_id> — Show one trade record by ID: &tradeview 123
+🌾 Trading Clients — Member Commands
+&ac [tool_set] — Trader only in tag channel: &ac [LEM/BEM/SEM] collects pending tags.
+&trader — Hay Day client panel: &trader setup #panel #tags @Trader (admin).
+&trader boards — Configured trader: recreate/refresh four private category overview threads.
+&trader pending [category=FOOD] — Configured trader: DM full BEM/SEM/LEM/FOOD outstanding client list.
+💰 Market Prices — Member Commands
+&marketstatus  • aliases: &pricesettings, &marketchannels — Show which Buying and Selling channels Doby watches.
+&price [item]  • aliases: &marketprice, &avgprice — Show automatic Buying, Selling and Market averages.
+&priceitems [search]  • aliases: &marketitems, &haydayitems, &pricekeywords — Search Doby's built-in Hay Day product/material keywords.
+📊 Polls — Member Commands
+&poll [mode] [content]  • aliases: &createpoll, &pollbuilder, &pbuilder — Open the Poll Builder, or use the optional quick-create syntax.
+🎅 Secret Santa — Member Commands
+&ct [page=1] — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+🎫 Tickets — Member Commands
+&ticketclose — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&tickethelp — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+🔊 Voice Channels — Member Commands
+&vcaccess — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&voicecheck  • aliases: &tempvoicecheck — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&voicestatus — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+👋 Welcome & Invites — Member Commands
+&invited [member]  • aliases: &invitelist — Show a detailed paginated list of invited usernames.
+&invites [member]  • aliases: &invite, &invitestats — Show invite statistics for yourself or another server member.
+✅ Valids — Member Commands
+&validchannel  • aliases: &validstatus, &validchannelstatus — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+Page 9/19 • Select another section or use the page buttons
+🐶 Dobby Commands — Continued
+💡 Suggestions — Member Commands
+&suggest <content> — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&suggestanonymous <content>  • aliases: &anonsuggest — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&suggestionhelp — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&suggestionstats [member] — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&suggestionstatus — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+📁 CommunityEconomyExtras — Member Commands
+&anniversary — Claim a modest reward on the anniversary of joining the server.
+&background — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&background buy <name> — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&economyoverview — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&weeklychampions — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+📁 EconomyAdditions — Member Commands
+&business — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&business buy — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&business collect — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+📁 PvPGames — Member Commands
+&connect5 <opponent> — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&gomoku <opponent> — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&hangmanduel <opponent> — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&mathduel <opponent> — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&move <value>  • aliases: &pvpplay — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&numberduel <opponent> — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&pvpstop — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+📁 PvPGames — Member Commands (2)
+&reversi <opponent> — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&rpspvp <opponent> — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+📁 QuizChallenge — Member Commands
+&quiz [options] — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&quizcount — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&quizdelete <qid> — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&quizimport — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&quizreport <reason> — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&quizstats [member] — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&quizstop — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+💞 Relationships & Daily Quests — Member Commands
+&adopt <ctx> <member> — Request adopt with another member.
+&adoptme <ctx> <member> — Request adoptme with another member.
+&aunt <ctx> <member> — Request aunt with another member.
+&bestfriend <ctx> <member> — Request bestie with another member.
+&brother <ctx> <member> — Request brother with another member.
+&cousin <ctx> <member> — Request cousin with another member.
+&date <ctx> <member> — Request date with another member.
+&daughter <ctx> <member> — Request daughter with another member.
+&engage <ctx> <member> — Request engage with another member.
+&father <ctx> <member> — Request father with another member.
+&friend <ctx> <member> — Request friend with another member.
+&godparent <ctx> <member> — Request godparent with another member.
+&helprelation  • aliases: &helpfun — Show social commands.
+&marry <ctx> <member> — Request marry with another member.
+&mother <ctx> <member> — Request mother with another member.
+Page 10/19 • Select another section or use the page buttons
+🐶 Dobby Commands — Continued
+💞 Relationships & Daily Quests — Member Commands (2)
+&openrelation <ctx> <member> — Request openrelation with another member.
+&poly <ctx> <member> — Request poly with another member.
+&quest  • aliases: &quests, &queststats, &queststreak — View today's three social quests and automatic coin rewards.
+&relationship [member]  • aliases: &family, &relstatus, &partner, &relation, &couple, &parents, &children, &siblings, &adopted, &relanniversary — View a relationship profile and family/history buttons.
+&relhistory [member] — View relationship history.
+&relsettings [setting] [value] — &relsettings mode open/exclusive/poly/unavailable; private on/off; optout on/off.
+&sister <ctx> <member> — Request sister with another member.
+&situationship <ctx> <member> — Request situationship with another member.
+&son <ctx> <member> — Request son with another member.
+&stepbrother <ctx> <member> — Request stepbrother with another member.
+&stepfather <ctx> <member> — Request stepfather with another member.
+💞 Relationships & Daily Quests — Member Commands (3)
+&stepmother <ctx> <member> — Request stepmother with another member.
+&stepsister <ctx> <member> — Request stepsister with another member.
+&tree [member]  • aliases: &familytree — Render direct family connections as an image.
+&twin <ctx> <member> — Request twin with another member.
+&uncle <ctx> <member> — Request uncle with another member.
+&unrelation <member> [kind]  • aliases: &disown, &disawon, &unadopt, &emancipate, &divorce, &breakup, &unsibling, &unfamily, &unfriend, &unbestie — End a specific relationship: &unrelation @member kind.
+📁 ShopRemaining — Member Commands
+&claimchallenge <number> — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&deals  • aliases: &shopdeals — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&weeklychallenges  • aliases: &challenges — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&wishlist — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&wishlist add <name> — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&wishlist remove <name> — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+📁 StealingBundle — Member Commands
+&stealingbundle  • aliases: &stealingbundles — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&stealingbundlestop — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+📁 UniversalGameStop — Member Commands
+stop or &stop — end active channel games (starter/admin) — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+📁 WordChainGame — Member Commands
+&wordchain — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&wordchainstop — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+🐶 General — Staff / Moderation Commands
+&helpmod — DM a permission-filtered moderator guide.
+💰 Economy — Staff / Moderation Commands
+&economychannelstatus  • aliases: &bankchannelstatus — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+🎉 Giveaways — Staff / Moderation Commands
+&allposted  • aliases: &ap — Mark all pending tags in this winner channel posted and notify winners.
+&collecttags — Show all currently unposted tags for the giveaway tied to this channel.
+&gaddtime <value> <duration> — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&gcancel <value> — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&gchanneloff — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&gcreate  • aliases: &giveawaycreate, &gsetup — Create a normal giveaway; choose instant or a custom claim duration using Set Pickup Time. Hay Day delivery remains manu
+&gdelete <value> — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+Page 11/19 • Select another section or use the page buttons
+🐶 Dobby Commands — Continued
+🎉 Giveaways — Staff / Moderation Commands (2)
+&gdelivered <giveaway_id> <member> — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&gedit <value> [field] [new_value]  • aliases: &giveawayedit, &geditbuilder — Open the full edit builder, or quickly edit one field.
+&gend <giveaway_id_or_message> — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&gentries <value>  • aliases: &gparticipants — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&gmanageroff — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&gpause <value> — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&gposttags <giveaway_id>  • aliases: &gp — Send every pending Hay Day tag for a normal giveaway and mark them posted.
+🎉 Giveaways — Staff / Moderation Commands (3)
+&gremovetime <value> <duration> — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&greroll <value> — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&gresume <value> — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&gsetchannel <channel>  • aliases: &giveawaychannel — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&gsetlog <channel> — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&gsetmanager <role> — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+🎉 Giveaways — Staff / Moderation Commands (4)
+&gsetthreadchannel <channel>  • aliases: &giveawaythreadchannel, &gthreadchannelset — Set the category location for public winner discussion channels.
+&gtemplate create <name> <giveaway_id> — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&gtemplate delete <name> — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&gthreadchannel — Show the configured public giveaway discussion-channel location.
+&gthreadchanneloff — Disable automatic public giveaway discussion channels.
+&tagbutton  • aliases: &tb — Post the winner-only tag submission button in this Doby winner channel.
+&wholeft  • aliases: &wl — Ping giveaway winners who have not submitted their Hay Day tag yet.
+🧰 Tool Giveaways — Staff / Moderation Commands
+&bigallposted  • aliases: &bap — Mark pending item claims Posted and start the host-selected pickup window; instant pickup requires manual confirmation.
+&bigblock <campaign_id> <member>  • aliases: &bblock — Host: block a Discord member from entering this Big Giveaway.
+&bigcollecttags  • aliases: &bct — Show all unposted tags belonging to this Big Giveaway claims channel.
+&bigunblock <campaign_id> <member>  • aliases: &bunblock — Host: remove a member from this Big Giveaway blacklist.
+&toolsclose <campaign_id>  • aliases: &tclose — Host: close new claims without deleting existing queues.
+&toolscollectionlog <channel>  • aliases: &tcl — Choose the channel that receives successful tool collection confirmations.
+&toolscollectionlogoff  • aliases: &tcloff — Disable tool collection confirmation logs.
+&toolscollectionlogstatus  • aliases: &tcls — Show the configured tool collection log channel.
+🧰 Tool Giveaways — Staff / Moderation Commands (2)
+&toolscreate [title]  • aliases: &tc — Open the Big Giveaway builder. Add preset or manual items, edit the description, select Pickup Duration (instant or cust
+&toolsexport <campaign_id> <tool_set>  • aliases: &te — Host: send all tags for one giveaway item directly in Discord instead of a text file.
+&toolslist  • aliases: &tl — List your tool giveaways.
+&toolspost <campaign_id> <tool_set>  • aliases: &tp — Host: show every pending tag for one item here, then mark exactly those claims posted and notify their owners.
+&toolsremind <campaign_id>  • aliases: &tr — Admin/Mod: manually remind everyone still waiting to collect in this giveaway.
+Page 12/19 • Select another section or use the page buttons
+🐶 Dobby Commands — Continued
+🛡️ Moderation — Staff / Moderation Commands
+&ban <member> [reason=No reason provided.] — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&clearwarnings <member>  • aliases: &clearwarns — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&cooldown <channel> <duration>  • aliases: &slowmode, &channelcooldown — Set slowmode for any mentioned text channel.
+&modkick <member> [reason=No reason provided.] — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&purge [args...]  • aliases: &clear, &clean — Clear N messages, optionally filtered by member, bots or message boundaries.
+&removewarn <member> <warning_id>  • aliases: &deletewarn — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+🛡️ Moderation — Staff / Moderation Commands (2)
+&servermute <member> <duration> [reason=No reason provided.]  • aliases: &smute, &globalmute, &allmute — Mute a member across the entire server using Discord timeout.
+&timeout <member> <minutes> [reason=No reason provided.]  • aliases: &mute — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&unban <user_id> [reason=No reason provided.] — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&untimeout <member> [reason=Mute removed by a moderator.]  • aliases: &unmute — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&warn <member> [reason=No reason provided.] — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+🛡️ Moderation — Staff / Moderation Commands (3)
+&warnings <member>  • aliases: &warns — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+🎞️ GIF Management — Staff / Moderation Commands
+&addgiff <action> <gif1> [gif2] [gif3] ...  • aliases: &addgif — Add GIFs to an action, including bounty_complete (bounty kill).
+💰 Market Prices — Staff / Moderation Commands
+&marketoff  • aliases: &priceoff — Stop automatic market channel tracking without erasing history.
+&marketsetup <buying_channel> <selling_channel>  • aliases: &pricesetup, &maxpricesetup — Set the two channels Doby watches automatically.
+&priceauto [item]  • aliases: &autoprice — Turn Doby auto-management ON for an existing Official Price.
+&priceautooff [item]  • aliases: &manualprice, &lockprice — Freeze the current Official Price so Doby stops auto-changing it.
+&pricedel <report_id>  • aliases: &priceremove, &deletereport — Mods: manually delete one bad parsed report.
+&pricereports <item>  • aliases: &marketreports, &pricelist — Mods: inspect the member messages currently used for an item.
+&setprice [item_price_mode]  • aliases: &officialprice, &modprice — Set a staff Official Price.
+🚫 Blacklisted Tags — Staff / Moderation Commands
+&bladd [tags]  • aliases: &blimport — Bulk add pasted tags or attached .txt tags (up to 10,000).
+&blcheck <tag> — Check whether a Hay Day player tag is blacklisted.
+&blexport — Export all active blacklisted tags as a text file.
+&blreason <tag> <reason> — Set a staff-only reason for a blacklisted tag.
+&blremove [tags]  • aliases: &blbulkremove — Remove one or many pasted/attached tags.
+&blsettings <staff_role> <public> <alerts> — Configure an existing public channel and a private staff-alert channel.
+&blsetup <staff_role> — Create a public blacklist channel and private staff alert channel: &blsetup @Staff.
+&blstatus — Show blacklist size and publication queue.
+&blsync — Fast blacklist sync: recover Doby blacklist posts and repair DB links.
+🤖 AutoMod — Staff / Moderation Commands
+&automod — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&automodaction <action> [timeout_minutes=10] — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&automodexempt — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&automodexempt channel <channel> — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&automodexempt role <role> — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&automodexempt user <member> — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+Page 13/19 • Select another section or use the page buttons
+🐶 Dobby Commands — Continued
+🤖 AutoMod — Staff / Moderation Commands (2)
+&automodlogs <channel> — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&automodreset — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&automodstats — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&automodstatus — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&badwords — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&badwords add <word> — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&badwords remove <word> — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+🤖 AutoMod — Staff / Moderation Commands (3)
+&massmentionstatus  • aliases: &mentionmutestatus — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&setmuterole [role]  • aliases: &automodmuterole — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+🔐 Verification — Staff / Moderation Commands
+&lockunverified <welcome_channel> <rules_channel> <verification_channel> [additional_channels...]  • aliases: &unverifiedlock — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&profileupdatepanel <channel>  • aliases: &pup — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&setverificationmod <role> — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&setverificationreview <channel> — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&syncunverified  • aliases: &resyncunverified — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+🔐 Verification — Staff / Moderation Commands (2)
+&unlockunverified  • aliases: &unverifiedlockoff — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&unverifiedadd [channels...]  • aliases: &addunverifiedchannel — Allow unverified members to view more channels.
+&unverifiedchannels  • aliases: &listunverifiedchannels — List every channel visible to unverified members.
+&unverifiedremove [channels...]  • aliases: &removeunverifiedchannel — Hide selected channels from unverified members.
+&verificationmod — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&verificationmodoff — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&verificationoff — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+🔐 Verification — Staff / Moderation Commands (3)
+&verificationsearchfix [limit=1000] [before_id] — Add searchable text to old review posts: [limit 1-10000] [before_message_id].
+&verificationstatus — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&verifypanel <channel> — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&verifysetup <verified_role> [unverified_role] [log_channel] [review_channel] [verification_mod_role] — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+🎫 Tickets — Staff / Moderation Commands
+&ticketadd <member> — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&ticketclaim — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&ticketdelete — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&ticketpanel <channel> [message=Click the button below to create a private support ticket.] — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&ticketremove <member> — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&ticketrename <name> — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+🎫 Tickets — Staff / Moderation Commands (2)
+&ticketsetup <category> <staff_role> [log_channel] — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&ticketstatus — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+Page 14/19 • Select another section or use the page buttons
+🐶 Dobby Commands — Continued
+🔊 Voice Channels — Staff / Moderation Commands
+&setvcaccess <role> — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&vcaccessoff — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&voiceoff — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&voicepanel <channel> — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&voicereset — Delete all active temporary rooms and disable the system.
+&voicesetup  • aliases: &setupvoice — Create the complete temporary voice system automatically.
+&voicesetupcustom <category> <lobby> [user_limit=0] [bitrate_kbps=64] [name_template=Voice Room {number}] — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+🎨 Reaction Roles — Staff / Moderation Commands
+&rradd <message_argument> <emoji_argument> <role>  • aliases: &reactionroleadd — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&rrclear <message_argument>  • aliases: &reactionroleclear — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&rrcreate <channel>  • aliases: &rrsetup, &reactionrolecreate — Interactively create one message with multiple reaction roles.
+&rrhelp  • aliases: &reactionrolehelp, &reactionroleshelp — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&rrlist <message_argument>  • aliases: &reactionrolelist — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+🎨 Reaction Roles — Staff / Moderation Commands (2)
+&rrmode <message_argument> <mode>  • aliases: &reactionrolemode — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&rrremove <message_argument> <emoji_argument>  • aliases: &reactionroleremove, &rrdelete — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+✅ Valids — Staff / Moderation Commands
+&clearvalidchannel  • aliases: &validchanneloff, &disablevalids — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&setvalidchannel <channel>  • aliases: &validsetup, &setvalids — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+💡 Suggestions — Staff / Moderation Commands
+&suggestionoff — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&suggestionrepair — Restore pending suggestion messages and their buttons.
+&suggestionsetup <suggestion_channel> [staff_role] [log_channel] [cooldown_minutes=10] — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+🔔 Notifications — Staff / Moderation Commands
+&notifications  • aliases: &notichannel, &notificationstatus — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+📝 Server Logs — Staff / Moderation Commands
+&logsettings  • aliases: &logstatus — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+💞 Relationships & Daily Quests — Staff / Moderation Commands
+&relreset <member> — Moderator: end all active relationships for a member.
+📁 StaffRoles — Staff / Moderation Commands
+&staffroles — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+📁 WeeklyChampionRoles — Staff / Moderation Commands
+&championroles — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&championroles off — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&championroles on — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&championroles sync — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+🐶 General — Administrator Commands
+&helpallmod — DM all available staff, moderator and administrator commands (admin only).
+Page 15/19 • Select another section or use the page buttons
+🐶 Dobby Commands — Continued
+💰 Economy — Administrator Commands
+&addbank <member> <amount> — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&addmoney <member> <amount> — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&cleareconomychannels  • aliases: &disablebankchannels — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&removebank <member> <amount> — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&removemoney <member> <amount> — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&removesalary <role> — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+💰 Economy — Administrator Commands (2)
+&resetmoney <member> — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&salarymode <mode> — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&setbank <member> <amount> — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&seteconomychannels <channel_1> <channel_2>  • aliases: &setbankchannels, &economychannels — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&setmoney <member> <amount> — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&setsalary <role> <amount> — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+🛒 Shop — Administrator Commands
+&expiryalerts [mode=status] — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&setshopchannel [channel]  • aliases: &shopchannel — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&shopadditem <key> <price> <name>  • aliases: &addshopitem — Add a custom collectible item to this server's shop.
+&shopadmin  • aliases: &sa — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&shopadmin add <key> <price> <name> — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&shopadmin edit <item_query> <field> <value> — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+🛒 Shop — Administrator Commands (2)
+&shopadmin give <member> <item_query> [quantity=1] — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&shopadmin list — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&shopadmin log [channel] — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&shopadmin remove <item_query>  • aliases: &shopadmin delete — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&shopadmin resetdefaults — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&shopadmin role <role> <price> — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+🛒 Shop — Administrator Commands (3)
+&shopadmin stock <item_query> <amount> — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&shopadmin take <member> <item_query> [quantity=1] — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&shopapprove <order_id> [value] — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&shopcolorrole <role> <monthly_price> <lifetime_price>  • aliases: &addcolorrole — Add 30-day and lifetime products for one color role.
+&shopfixroles  • aliases: &premiumfixroles — Repair already-created premium roles without repurchasing any items.
+&shoporderchannel <channel> — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+🛒 Shop — Administrator Commands (4)
+&shoporders — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&shopprice <item_query> <price>  • aliases: &setitemprice — Set an item's purchase price.
+&shopreject <order_id> — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&shoprolecheck  • aliases: &premiumrolecheck — Diagnose Dobby's role hierarchy; never edit roles or inventory.
+&shopwealthrole <role> <price>  • aliases: &addwealthrole, &wealthroleshop — Add or update a permanent wealth-status role product.
+Page 16/19 • Select another section or use the page buttons
+🐶 Dobby Commands — Continued
+⚙️ Administration — Administrator Commands
+&givelevel <member> <amount> — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&givevalid <member> [amount=1] — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&givexp <member> <amount> — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&removevalid <member> [amount=1] — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&removexp <member> <amount> — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&resetlevel <member> — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+⚙️ Administration — Administrator Commands (2)
+&resetvalid <member> — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&resetxp <member> — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&setlevel <member> <level> — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&setvalid <member> <amount> — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&setxp <member> <amount> — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+🎮 Game Channels — Administrator Commands
+&gamechannel add #games-cmd  • aliases: &gamechannel set — Admin: approve a game channel. Example: &gamechannel add #games-cmd
+&gamechannel clear CONFIRM — Admin: clear all game channels. Example: &gamechannel clear CONFIRM
+&gamechannel remove #games-cmd  • aliases: &gamechannel delete — Admin: revoke one channel. Example: &gamechannel remove #games-cmd
+🛠️ Custom Commands — Administrator Commands
+&commandlist — List admin-disabled commands, aliases and custom fun commands.
+&delalias <alias> — Remove an admin-created alias. Example: &delalias cops
+&delcommand <existing command>  • aliases: &cmddelete — Disable any prefix command for this server. Usage: &delcommand kill
+&funadd <name> | <text using {actor} and {target}> — Add a fun command. Example: &funadd cheerup | {actor} cheers for {target}!
+&fundelete <name> CONFIRM — Delete a custom fun command. Example: &fundelete cheerup CONFIRM
+&funedit <name> | <replacement text> — Edit custom fun text. Example: &funedit cheerup | New text for {target}!
+&restorecommand <command>  • aliases: &cmdrestore — Restore a disabled command. Usage: &restorecommand kill
+&setalias <existing command> <new alias>  • aliases: &alias, &addalias — Alias any prefix command, including subcommands.
+🎞️ GIF Management — Administrator Commands
+&gifrole [add|remove|list] [@Role] — Admin: configure roles allowed to add custom GIFs.
+&gifrole add @Role — Admin: authorize a role to add GIFs. Example: &gifrole add @GIF Mod
+&gifrole list — Admin: view roles that can add custom GIFs.
+&gifrole remove @Role  • aliases: &gifrole delete — Admin: revoke a role's GIF adding permission.
+&gifstorage — Admin: view the number and storage space of saved local GIFs.
+&removegiff <action> <number>  • aliases: &removegif — Remove a numbered GIF, including bounty_complete.
+&setgiff <action> <number> <gif_url>  • aliases: &editgiff, &setgif — Replace a numbered GIF, including bounty_complete.
+🤝 Trade History — Administrator Commands
+&tradeaudit <trade_id> — Admin views audit history of a trade: &tradeaudit 123
+&tradelog [trader] [partner] [details] — Admin records a verified trade: &tradelog @Trader @Partner 10 Bolts | 5000 coins
+&tradevoid <trade_id> [reason] — Admin voids an incorrect trade without erasing its audit trail: &tradevoid 123 reason
+🌾 Trading Clients — Administrator Commands
+&trader panel [trader] — Admin: &trader panel @Trader — republish the persistent client button.
+&trader setup [panel_channel] [tag_channel] [trader] — Admin: &trader setup #clients-channel #tags-channel @Trader
+💬 Auto Replies — Administrator Commands
+&autoreply <channel> <text>  • aliases: &autoreplysetup, &setautoreply — Set/update an auto reply for one channel. Repeat for as many channels as needed.
+&autoreplylist  • aliases: &arl — List every auto-reply configured in this server.
+&autoreplyoff <channel>  • aliases: &removeautoreply — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&autoreplyshow <channel>  • aliases: &autoreplyinfo — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+Page 17/19 • Select another section or use the page buttons
+🐶 Dobby Commands — Continued
+🎭 Auto Roles — Administrator Commands
+&autorole <role> — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&autoroleoff  • aliases: &disableautorole — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&autorolestatus  • aliases: &checkautorole — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+🎖️ Level Roles — Administrator Commands
+&checkroles  • aliases: &checklevelroles — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&syncrole [member]  • aliases: &synclevelrole — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+👋 Welcome & Invites — Administrator Commands
+&editwelcome <message>  • aliases: &welcomemessage, &setwelcomemessage — Edit the public message sent whenever a member joins.
+&goodbyemessage <message> — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&goodbyeoff — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&joinlogoff — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&leavelogoff — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&refreshinvites — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&resetwelcome  • aliases: &resetwelcomemessage — Reset the public welcome message to Doby's default template.
+👋 Welcome & Invites — Administrator Commands (2)
+&setgoodbye <channel> — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&setjoinlog <channel>  • aliases: &setmodwelcome, &setjoinlogs — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&setleavelog <channel>  • aliases: &setleavelogs — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&setwelcome <channel> — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&showwelcome  • aliases: &viewwelcome, &currentwelcome — Show the current public welcome-message template.
+&testjoinlog — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&testleavelog — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+👋 Welcome & Invites — Administrator Commands (3)
+&testwelcome — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&welcomeoff — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&welcomestatus — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+🔔 Notifications — Administrator Commands
+&notificationsoff  • aliases: &notichanneloff, &disablenotifications — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&setnotifications <channel>  • aliases: &setnotichannel, &notificationchannel — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+📝 Server Logs — Administrator Commands
+&disablelog  • aliases: &logdisable — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&setlog <channel>  • aliases: &logchannel — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&testdeletelog — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+💾 Backups — Administrator Commands
+&backup  • aliases: &serverbackup — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&backup create [name=server-backup] — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&backup delete <backup_id> — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&backup help — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&backup info <backup_id> — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&backup list — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+Page 18/19 • Select another section or use the page buttons
+🐶 Dobby Commands — Continued
+💾 Backups — Administrator Commands (2)
+&backup restore <backup_id> [mode=merge] — Use the command with the required values shown in <angle brackets>; values in [square brackets] are optional.
+&createbackup [name=server-backup]  • aliases: &backupzip — Create a server backup ZIP and send it in this channel.
+Page 19/19 • Select another section or use the page buttons

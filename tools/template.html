@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en" data-pal="purple">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dobby commands</title>
+<meta name="claude:search" content="Documentation site for the Dobby Discord bot, listing over 700 commands sorted into tabs such as General, Economy, Games, Fun and interactions, Relationships, Giveaways, Hay Day trading, Leaderboards, Staff and Admin. Readers browse sub-topics, search one tab or every tab, and copy commands. A cartoon elf mascot on the home page asks for socks. Dark purple or crimson themes in light and dark mode, like a bot command reference or help wiki.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f6f2fd,#120a1f);--panel:light-dark(#ffffff,#1c1230);--panel2:light-dark(#ece3fa,#271845);--line:light-dark(#ddd0f2,#3a2862);--ink:light-dark(#1c0f33,#f1eafc);--mute:light-dark(#5d4b7e,#ab9bc8);--acc:light-dark(#6b2fd6,#b98aff);--accink:light-dark(#fff,#17092b);--hot:light-dark(#d1245a,#ff6f9b);--code:light-dark(#f3edfc,#0d0717);--hero:light-dark(#2a1150,#2a1150);--heroink:#f4ecff}
+:root[data-pal=red]{--bg:light-dark(#fdf3f3,#150709);--panel:light-dark(#ffffff,#210b0f);--panel2:light-dark(#fbe2e5,#331217);--line:light-dark(#f0cbd1,#55202a);--ink:light-dark(#2a0a0f,#fbecee);--mute:light-dark(#7a4750,#c99ea5);--acc:light-dark(#c8102e,#ff5468);--accink:light-dark(#fff,#1c0306);--hot:light-dark(#8a1538,#ffb347);--code:light-dark(#fdf0f1,#0e0405);--hero:#5a0a19}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Fredoka,Nunito,sans-serif;line-height:1.1;margin:0}
+code,kbd{font-family:"JetBrains Mono",ui-monospace,monospace}
+pre,.scroll{overflow-x:auto}code{overflow-wrap:anywhere}html{scroll-padding-top:150px}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+.top{display:flex;align-items:center;gap:14px;padding-block:12px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font:700 22px Fredoka,sans-serif;color:var(--ink);text-decoration:none;flex:none}
+.brand svg{width:38px;height:38px}
+.search{flex:1 1 380px;display:flex;align-items:center;gap:0;background:var(--panel);border:2px solid var(--line);border-radius:14px;padding:3px}
+.search:focus-within{border-color:var(--acc)}
+.search svg{flex:none;width:20px;height:20px;margin:0 6px 0 10px;color:var(--mute)}
+.search input{flex:1;border:0;background:none;color:var(--ink);font:16px Nunito,sans-serif;padding:9px 4px;outline:none}
+.scope{display:flex;background:var(--panel2);border-radius:10px;padding:3px;flex:none}
+.scope button{border:0;background:none;padding:7px 11px;border-radius:8px;font-size:14px;font-weight:700;color:var(--mute);min-height:36px}
+.scope button[aria-pressed=true]{background:var(--acc);color:var(--accink)}
+.tools{display:flex;gap:8px;flex:none}
+.tbtn{height:44px;min-width:44px;border-radius:12px;border:2px solid var(--line);background:var(--panel);display:grid;place-items:center;padding:0 10px;gap:6px;grid-auto-flow:column;font-weight:700;font-size:14px}
+.tbtn svg{width:20px;height:20px}
+.sw{width:16px;height:16px;border-radius:50%;display:inline-block}
+.tabs{display:flex;gap:4px;overflow-x:auto;scrollbar-width:thin;padding-bottom:0}
+.tabs a{flex:none;text-decoration:none;color:var(--mute);font-weight:800;font-size:15px;padding:10px 14px 12px;border-bottom:3px solid transparent;display:flex;gap:7px;align-items:center}
+.tabs a:hover{color:var(--ink)}
+.tabs a[aria-current=page]{color:var(--acc);border-bottom-color:var(--acc)}
+.tabs .n{font-size:12px;background:var(--panel2);color:var(--mute);border-radius:99px;padding:1px 7px}
+@media(max-width:700px){.search{order:3;flex-basis:100%}.scope button{padding:7px 8px}.tbtn .lbl{display:none}}
+</style>
+<header>
+  <div class="wrap top">
+    <a class="brand" href="#home" aria-label="Dobby commands home">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M8 20 L1 15 Q3 23 9 25z M32 20 L39 15 Q37 23 31 25z" fill="#f2b98f"/><circle cx="20" cy="23" r="12" fill="#f8d2ad"/><path d="M7 17 Q14 2 30 4 Q36 5 37 11 Q33 8 30 10 Q32 14 33 17z" fill="var(--hot)"/><rect x="6" y="15" width="28" height="5" rx="2.5" fill="#fff"/><circle cx="36" cy="12" r="3" fill="#fff"/><circle cx="16" cy="24" r="2" fill="#2a1608"/><circle cx="24" cy="24" r="2" fill="#2a1608"/><path d="M16 29 q4 3 8 0" fill="none" stroke="#2a1608" stroke-width="1.6" stroke-linecap="round"/></svg>
+      Dobby docs
+    </a>
+    <div class="search" role="search">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="q" type="search" placeholder="Search commands, aliases or what they do…  ( / )" aria-label="Search commands" autocomplete="off">
+      <div class="scope" role="group" aria-label="Search scope">
+        <button id="scTab" aria-pressed="true">This tab</button>
+        <button id="scAll" aria-pressed="false">All tabs</button>
+      </div>
+    </div>
+    <div class="tools">
+      <button class="tbtn" id="palBtn" title="Switch colour: purple or red"><span class="sw" id="palSw"></span><span class="lbl" id="palLbl">Purple</span></button>
+      <button class="tbtn" id="modeBtn" title="Switch light or dark mode" aria-label="Switch light or dark mode"><svg id="modeIc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"></svg></button>
+    </div>
+  </div>
+  <nav class="wrap tabs" id="tabs" aria-label="Command categories"></nav>
+</header>
+
+<style>
+.hero{background:var(--hero);color:var(--heroink)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:28px;align-items:center;padding-block:34px 40px}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+.stage{position:relative;display:grid;grid-template-columns:minmax(0,1fr);justify-items:center}
+.bubble{position:relative;background:#fff;color:#1c0f33;border-radius:22px;padding:16px 20px;font:600 20px/1.3 Fredoka,sans-serif;max-width:460px;width:100%;min-height:78px;box-shadow:0 6px 0 rgba(0,0,0,.18);margin-bottom:6px}
+.bubble::after{content:"";position:absolute;left:50%;bottom:-14px;margin-left:-14px;border:14px solid transparent;border-top-color:#fff;border-bottom:0}
+.bubble code{font-size:15px;background:#efe6fb;padding:1px 6px;border-radius:6px}
+.dog{width:min(340px,80vw);height:auto;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.dog .tail{transform-origin:252px 66px;animation:wag 1.6s ease-in-out infinite}
+.dog.happy .tail{animation-duration:.22s}
+.dog.sad .tail{animation:none;transform:rotate(24deg)}
+.dog .earL,.dog .earR{transition:transform .35s;transform-box:fill-box}.dog .earL{transform-origin:right center}.dog .earR{transform-origin:left center}
+.dog.sad .earL{transform:rotate(-22deg)}.dog.sad .earR{transform:rotate(22deg)}
+.dog.happy .earL{transform:rotate(12deg)}.dog.happy .earR{transform:rotate(-12deg)}
+.dog .head{transform-origin:170px 220px;transition:transform .3s}
+.dog.happy .head{animation:bob .35s ease-in-out 3}
+.dog .tear{opacity:0;transition:opacity .3s}.dog.sad .tear{opacity:1}
+.dog .mouthHappy{opacity:0}.dog.happy .mouthHappy{opacity:1}.dog.happy .mouthIdle{opacity:0}
+@keyframes wag{0%,100%{transform:rotate(-14deg)}50%{transform:rotate(18deg)}}
+@keyframes bob{50%{transform:translateY(-8px) rotate(-3deg)}}
+.acts{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:8px}
+.pill{border:0;border-radius:99px;padding:11px 18px;font-weight:800;font-size:15px;min-height:44px;background:var(--acc);color:var(--accink)}
+.pill.ghost{background:rgba(255,255,255,.12);color:var(--heroink);box-shadow:inset 0 0 0 2px rgba(255,255,255,.35)}
+.socks{margin-top:10px;font-weight:700;font-size:14px;opacity:.85;text-align:center}
+.flysock{position:fixed;width:48px;height:48px;z-index:50;pointer-events:none;transition:transform .7s cubic-bezier(.3,.7,.3,1),opacity .2s .65s}
+.intro h1{font-size:clamp(34px,5vw,52px);font-weight:700}
+.intro p{font-size:17px;max-width:56ch;opacity:.92;margin:14px 0 20px}
+.legend{display:grid;gap:10px;margin:0;padding:0;list-style:none}
+.legend li{display:flex;gap:12px;align-items:baseline;background:rgba(255,255,255,.08);border-radius:12px;padding:10px 14px;font-size:15px}
+.legend code{flex:none;font-size:14px;font-weight:600;color:#fff;background:rgba(255,255,255,.14);padding:2px 8px;border-radius:7px}
+.stats{display:flex;gap:26px;flex-wrap:wrap;margin-top:22px}
+.stats b{display:block;font:700 34px Fredoka,sans-serif}
+.stats span{font-size:14px;opacity:.8}
+</style>
+<main id="main">
+<section id="homeView">
+  <div class="hero">
+    <div class="wrap">
+      <div class="stage">
+        <div class="bubble" id="bubble" aria-live="polite">Hii, it's Dobby! Did you bring my socks?</div>
+        <svg class="dog" id="dog" viewBox="0 0 340 330" role="img" aria-label="Dobby the elf. Tap him to get a command tip.">
+          <ellipse cx="170" cy="320" rx="110" ry="9" fill="#000" opacity=".25"/>
+          <path d="M112 318 L132 236 Q170 222 208 236 L228 318 Z" fill="var(--acc)"/>
+          <path d="M132 236 l10 14 l10 -14 l10 14 l8 -14 l8 14 l10 -14 l10 14 l10 -14 Q170 222 132 236z" fill="#ffd34d"/>
+          <rect x="120" y="286" width="100" height="12" rx="4" fill="#3b2412"/>
+          <rect x="160" y="283" width="20" height="18" rx="3" fill="#ffd34d"/>
+          <circle cx="112" cy="282" r="15" fill="#f8d2ad"/><circle cx="228" cy="282" r="15" fill="#f8d2ad"/>
+          <path d="M118 318 q-22 0 -22 10 h52 v-10z M222 318 q22 0 22 10 h-52 v-10z" fill="#3b2412"/>
+          <circle cx="170" cy="262" r="11" fill="#fff" stroke="#c99a1a" stroke-width="3"/>
+          <text x="170" y="267" text-anchor="middle" font-family="Fredoka" font-weight="700" font-size="12" fill="#7a5a00">D</text>
+          <g class="head">
+            <g class="earL"><path d="M104 150 L58 122 Q70 160 108 178z" fill="#f2b98f"/><path d="M100 152 L72 136 Q80 158 104 170z" fill="#e79a76"/></g>
+            <g class="earR"><path d="M236 150 L282 122 Q270 160 232 178z" fill="#f2b98f"/><path d="M240 152 L268 136 Q260 158 236 170z" fill="#e79a76"/></g>
+            <circle cx="170" cy="158" r="70" fill="#f8d2ad"/>
+            <path d="M104 132 q20 -8 30 8 q10 -14 24 -4 q14 -12 26 2 q12 -14 26 -4 q14 -8 26 4 l0 -16 h-132z" fill="#8a4a22"/>
+            <path d="M96 120 Q150 30 236 46 Q266 52 272 82 Q252 62 232 70 Q240 96 244 120z" fill="var(--hot)"/>
+            <rect x="92" y="110" width="156" height="22" rx="11" fill="#fff"/>
+            <g class="tail"><circle cx="274" cy="88" r="14" fill="#fff"/></g>
+            <g id="eyes">
+              <ellipse cx="142" cy="156" rx="14" ry="16" fill="#fff"/><ellipse cx="198" cy="156" rx="14" ry="16" fill="#fff"/>
+              <circle class="pupil" cx="142" cy="158" r="8" fill="#2a1608"/><circle class="pupil" cx="198" cy="158" r="8" fill="#2a1608"/>
+              <circle class="glint" cx="146" cy="153" r="3" fill="#fff"/><circle class="glint" cx="202" cy="153" r="3" fill="#fff"/>
+            </g>
+            <circle cx="120" cy="186" r="11" fill="#ff8fa3" opacity=".55"/><circle cx="220" cy="186" r="11" fill="#ff8fa3" opacity=".55"/>
+            <g fill="#c9835a"><circle cx="126" cy="176" r="1.8"/><circle cx="133" cy="181" r="1.8"/><circle cx="214" cy="176" r="1.8"/><circle cx="207" cy="181" r="1.8"/></g>
+            <path class="tear" d="M130 174 q-5 10 0 14 q6 -4 0 -14z" fill="#7cc6ff"/>
+            <circle cx="170" cy="178" r="7" fill="#e9a27e"/>
+            <path class="mouthIdle" d="M154 196 q16 14 32 0" fill="none" stroke="#2a1608" stroke-width="4" stroke-linecap="round"/>
+            <g class="mouthHappy"><path d="M150 192 q20 32 40 0z" fill="#5a1a1a"/><path d="M162 204 q8 14 16 0z" fill="#ff7b8a"/></g>
+          </g>
+        </svg>
+        <div class="acts">
+          <button class="pill" id="giveSock">Give him a sock</button>
+          <button class="pill ghost" id="noSock">I forgot the socks</button>
+          <button class="pill ghost" id="tipBtn">Give me a tip</button>
+        </div>
+        <div class="socks" id="sockCount"></div>
+      </div>
+      <div class="intro">
+        <h1>Every Dobby command, sorted and searchable</h1>
+        <p>Pick a tab above, or search one tab or all of them at once. Tap any command to copy it, then paste it into Discord.</p>
+        <ul class="legend">
+          <li><code>&lt;value&gt;</code>Required. You must type something here.</li>
+          <li><code>[value]</code>Optional. Leave it out and Dobby uses a default.</li>
+          <li><code>&amp;help &lt;command&gt;</code>Ask Dobby himself for the full explanation of any command.</li>
+        </ul>
+        <div class="stats" id="stats"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.home2{padding-block:34px 50px}
+.home2 h2{font-size:30px;margin-bottom:16px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
+.tcard{display:block;text-decoration:none;color:var(--ink);background:var(--panel);border:2px solid var(--line);border-radius:18px;padding:18px;transition:border-color .15s,transform .15s}
+.tcard:hover{border-color:var(--acc);transform:translateY(-2px)}
+.tcard h3{font-size:22px;display:flex;justify-content:space-between;gap:8px;align-items:baseline}
+.tcard h3 span{font:800 14px Nunito,sans-serif;color:var(--acc)}
+.tcard p{margin:8px 0 10px;color:var(--mute);font-size:15px}
+.tcard .subs{display:flex;flex-wrap:wrap;gap:5px}
+.tcard .subs i{font-style:normal;font-size:12px;font-weight:700;background:var(--panel2);border-radius:99px;padding:2px 9px;color:var(--mute)}
+</style>
+<section class="wrap home2" id="homeTabs">
+  <h2>Browse by topic</h2>
+  <div class="cards" id="tabCards"></div>
+</section>
+
+<style>
+.view{padding-block:26px 60px}
+.vhead{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-bottom:16px}
+.vhead h1{font-size:clamp(32px,4.4vw,46px)}
+.vhead p{margin:8px 0 0;color:var(--mute);max-width:70ch}
+.permf{display:flex;gap:4px;background:var(--panel2);padding:4px;border-radius:12px}
+.permf button{border:0;background:none;padding:8px 12px;border-radius:9px;font-weight:800;font-size:14px;color:var(--mute);min-height:40px}
+.permf button[aria-pressed=true]{background:var(--panel);color:var(--ink);box-shadow:0 1px 0 var(--line)}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 22px;padding:14px;background:var(--panel);border:1px solid var(--line);border-radius:16px}
+.chips button{border:2px solid var(--line);background:var(--bg);border-radius:99px;padding:7px 14px;font-weight:800;font-size:14px;min-height:40px;color:var(--ink)}
+.chips button span{color:var(--mute);font-weight:700;margin-left:4px}
+.chips button[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:var(--accink)}
+.chips button[aria-pressed=true] span{color:inherit;opacity:.8}
+@media(max-width:600px){.chips{flex-wrap:nowrap;overflow-x:auto;padding:10px}.chips button{flex:none}}
+.grp{margin-bottom:34px}
+.grp>h2{font-size:26px;display:flex;align-items:baseline;gap:10px;padding-bottom:10px;border-bottom:2px solid var(--line);margin-bottom:6px}
+.grp>h2 small{font:700 14px Nunito,sans-serif;color:var(--mute)}
+.gnote{color:var(--mute);margin:6px 0 14px;font-size:15px}
+.game{background:var(--panel2);border-radius:18px;padding:14px;margin:14px 0}
+.game h3{font-size:19px;margin:2px 4px 12px;display:flex;gap:8px;align-items:baseline}
+.game h3 small{font:700 13px Nunito,sans-serif;color:var(--mute)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:12px;margin-top:12px}
+.game .grid{margin-top:0}
+.cmd{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 14px 12px;display:flex;flex-direction:column;gap:8px}
+.cmd.flash{animation:flash 1.6s}
+@keyframes flash{0%,40%{box-shadow:0 0 0 4px var(--acc)}100%{box-shadow:0 0 0 0 transparent}}
+.crow{display:flex;gap:8px;align-items:flex-start}
+.use{flex:1;font-size:14.5px;font-weight:600;background:var(--code);border-radius:9px;padding:6px 9px;color:var(--ink);text-align:left;border:0;line-height:1.45}
+.use .nm{color:var(--acc);font-weight:700}
+.copy{flex:none;width:40px;height:40px;border-radius:10px;border:1px solid var(--line);background:var(--panel);display:grid;place-items:center;color:var(--mute)}
+.copy:hover{color:var(--acc);border-color:var(--acc)}
+.copy svg{width:18px;height:18px}
+.desc{margin:0;font-size:15px}
+.meta{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:13px}
+.badge{font-weight:800;font-size:12px;border-radius:6px;padding:2px 8px}
+.b-member{background:var(--panel2);color:var(--mute)}
+.b-staff{background:#f5b62a;color:#3a2600}
+.b-admin{background:var(--hot);color:#fff}
+.al{font-family:"JetBrains Mono",monospace;font-size:12.5px;border:1px dashed var(--line);border-radius:6px;padding:1px 6px;color:var(--mute);background:none;cursor:pointer}
+.al:hover{color:var(--acc);border-color:var(--acc)}
+.ex{font-size:13px;color:var(--mute)}
+.ex code{color:var(--ink);background:var(--code);padding:1px 6px;border-radius:5px}
+.where{font-size:12px;font-weight:800;color:var(--acc);text-decoration:none}
+mark{background:color-mix(in srgb,var(--acc) 30%,transparent);color:inherit;border-radius:3px;padding:0 1px}
+.empty{padding:40px 20px;text-align:center;color:var(--mute);background:var(--panel);border-radius:18px;border:2px dashed var(--line)}
+.empty b{display:block;font:600 22px Fredoka,sans-serif;color:var(--ink);margin-bottom:6px}
+.toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,120px);background:var(--ink);color:var(--bg);padding:11px 18px;border-radius:12px;font-weight:800;z-index:60;transition:transform .25s}
+.toast.on{transform:translate(-50%,0)}
+footer{border-top:1px solid var(--line);padding:22px 0;color:var(--mute);font-size:14px}
+</style>
+<section class="wrap view" id="tabView" hidden></section>
+<section class="wrap view" id="searchView" hidden></section>
+</main>
+<footer><div class="wrap">Dobby command reference · <span id="fcount"></span> commands · Descriptions marked by the bot as "use the command…" were rewritten in plain words from the command's name, so check <code>&amp;help &lt;command&gt;</code> if one looks off.</div></footer>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+{
+const CMDS = /*DATA*/[];
+const TABS = [
+ {id:'home',name:'Home'},
+ {id:'general',name:'General',blurb:'Everyday member commands: help, profiles, messages, invites, valids, tickets, voice, polls and suggestions.',order:['General','Profile','Message activity','Invites','Valids','Suggestions','Tickets','Voice channels','Polls','Secret Santa']},
+ {id:'economy',name:'Economy',blurb:'Coins in and out: earning, the shop, gambling, robbing other members and placing bounties.',order:['Wallet & earning','Shop','Extras & business','Gambling','Robbery & protection','Bounties & hitman']},
+ {id:'games',name:'Games',blurb:'Every game Dobby runs, sorted by kind. Games with more than one command (start, stop, settings) are boxed together.',order:['Picture guessing','Flag quiz','Card games','Board games','PvP duels','Quick 1v1 battles','Party & multiplayer','Word games','Trivia & quiz','Solo & casual','Prompts (truth, dare & more)','Game setup & control']},
+ {id:'fun',name:'Fun & interactions',blurb:'GIF actions and silly checks you use on other members. Most take an optional @Member.',order:['Affection & romance','Friendly & supportive','Teasing & reactions','Attacks & combat','Magic & chaos','Fake punishments','Meters & scores','Generators & fortunes','Server picks','Battle stats','GIF setup']},
+ {id:'social',name:'Relationships',blurb:'Ask members to be your partner, family or friends, then see your family tree and daily social quests.',order:['Romance','Family','Friends','Profiles, quests & settings']},
+ {id:'giveaways',name:'Giveaways',blurb:'Enter and check giveaways, host and manage them, and run Big (tool) giveaways for Hay Day items.',order:['Joining & checking','Hosting & managing','Big (tool) giveaways']},
+ {id:'trading',name:'Hay Day trading',blurb:'Hay Day posts, recorded trades, trader client panels, market prices and the blacklisted tag list.',order:['Post builder','Trade history','Trading clients','Market prices','Blacklisted tags']},
+ {id:'leaderboards',name:'Leaderboards',blurb:'Every ranking Dobby keeps, from wealth and robberies to game wins and giveaways.',order:['Overview & ranks','Economy & crime','Games','Social & activity','Giveaways & trading']},
+ {id:'staff',name:'Staff',blurb:'Moderation and server setup for staff and moderators.',order:['Staff guide','Moderation','AutoMod','Verification','Tickets','Voice channels','Reaction roles','Valids','Suggestions','Notifications','Server logs','Staff & champion roles','Economy channels']},
+ {id:'admin',name:'Admin',blurb:'Administrator controls: balances, the shop, levels, custom commands, welcome messages, logs and backups.',order:['Admin guide','Economy','Shop','Levels, XP & valids','Custom commands','Auto replies & roles','Welcome & leave messages','Logs & notifications','Backups']}
+];
+const NOTES = {
+ 'Picture guessing':'All picture games work the same way: type the game name, optionally with 1–30 rounds, then type your guess in chat.',
+ 'Card games':'Some card games are started from a lobby and only list a stop command here.',
+ 'Quick 1v1 battles':'Mention a member to challenge them. Leave it out and Dobby picks for you.',
+ 'Fake punishments':'All for fun. None of these really ban, kick, jail or time anyone out.',
+ 'Meters & scores':'Random, playful scores. Not stored, not serious.'
+};
+const TAB = Object.fromEntries(TABS.map(t=>[t.id,t]));
+CMDS.forEach((c,i)=>{c.id='c'+i;c.s=(c.u+' '+c.a.join(' ')+' '+c.d+' '+c.g+' '+c.gm+' '+c.e).toLowerCase();c.base=c.k.split(' ')[0]});
+
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+const store={get(k,d){try{const v=localStorage.getItem('dobby.'+k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem('dobby.'+k,JSON.stringify(v))}catch(e){}}};
+
+let state={tab:'home',q:'',scope:'tab',grp:{},perm:'all'};
+
+/* ---------- theme ---------- */
+const root=document.documentElement;
+let pal=store.get('pal','purple'), mode=store.get('mode',null);
+const MOON='<path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/>';
+const SUN='<circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/>';
+function isDark(){return mode?mode==='dark':matchMedia('(prefers-color-scheme: dark)').matches}
+function applyTheme(){
+  root.dataset.pal=pal;
+  if(mode) root.dataset.theme=mode;
+  $('palSw').style.background=pal==='red'?'#e0142f':'#8b4dff';
+  $('palLbl').textContent=pal==='red'?'Red':'Purple';
+  $('modeIc').innerHTML=isDark()?SUN:MOON;
+}
+$('palBtn').addEventListener('click',()=>{pal=pal==='red'?'purple':'red';store.set('pal',pal);applyTheme()});
+$('modeBtn').addEventListener('click',()=>{mode=isDark()?'light':'dark';store.set('mode',mode);applyTheme()});
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change',applyTheme);
+new MutationObserver(()=>{const t=root.dataset.theme;if((t==='dark'||t==='light')&&t!==mode){mode=t;applyTheme()}}).observe(root,{attributes:true,attributeFilter:['data-theme']});
+
+/* ---------- toast & copy ---------- */
+let tt;
+function toast(msg){const t=$('toast');t.textContent=msg;t.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('on'),1600)}
+async function copy(text){
+  try{await navigator.clipboard.writeText(text);toast('Copied '+text)}
+  catch(e){toast('Copy blocked here. Select the text instead')}
+}
+
+/* ---------- rendering ---------- */
+const COPY_IC='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><rect x="8" y="8" width="12" height="12" rx="2.5"/><path d="M16 8V5.5A1.5 1.5 0 0 0 14.5 4h-9A1.5 1.5 0 0 0 4 5.5v9A1.5 1.5 0 0 0 5.5 16H8"/></svg>';
+function hl(text,terms){
+  let s=esc(text);
+  if(!terms.length) return s;
+  const re=new RegExp('('+terms.map(t=>esc(t).replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('|')+')','gi');
+  return s.replace(/(<[^>]*>)|([^<]+)/g,(m,tag,txt)=>tag?tag:txt.replace(re,'<mark>$1</mark>'));
+}
+function usageHTML(u,terms){
+  const m=u.match(/^(&[^\s<\[(]+(?: [a-z|]+(?= |$))*)(.*)$/);
+  if(!m) return hl(u,terms);
+  return '<span class="nm">'+hl(m[1],terms)+'</span>'+hl(m[2],terms);
+}
+function card(c,terms,showWhere){
+  const al=c.a.map(a=>'<button class="al" data-copy="'+esc(a)+'" title="Copy alias">'+hl(a,terms)+'</button>').join('');
+  const where=showWhere?'<a class="where" href="#'+c.t+'" data-goto="'+c.id+'">'+esc(TAB[c.t].name)+' › '+esc(c.g)+(c.gm?' › '+esc(c.gm):'')+'</a>':'';
+  return '<article class="cmd" id="'+c.id+'">'
+   +'<div class="crow"><button class="use" data-copy="&'+esc(c.k)+'" title="Copy &'+esc(c.k)+'"><code>'+usageHTML(c.u,terms)+'</code></button>'
+   +'<button class="copy" data-copy="&'+esc(c.k)+'" aria-label="Copy &'+esc(c.k)+'">'+COPY_IC+'</button></div>'
+   +'<p class="desc">'+hl(c.d,terms)+'</p>'
+   +(c.e?'<div class="ex">Example: <code>'+hl(c.e,terms)+'</code></div>':'')
+   +'<div class="meta"><span class="badge b-'+c.p+'">'+(c.p==='member'?'Member':c.p==='staff'?'Staff':'Admin')+'</span>'+(al?'<span>also</span>'+al:'')+'</div>'
+   +where+'</article>';
+}
+function groupBody(list,terms){
+  const byGame=new Map(), loose=[];
+  list.forEach(c=>{if(c.gm){if(!byGame.has(c.gm))byGame.set(c.gm,[]);byGame.get(c.gm).push(c)}else loose.push(c)});
+  let h='';
+  for(const [g,arr] of byGame){
+    if(arr.length<2){loose.push(...arr);continue}
+    h+='<div class="game"><h3>'+esc(g)+' <small>'+arr.length+' commands</small></h3><div class="grid">'+arr.map(c=>card(c,terms)).join('')+'</div></div>';
+  }
+  loose.sort((a,b)=>list.indexOf(a)-list.indexOf(b));
+  if(loose.length) h+='<div class="grid">'+loose.map(c=>card(c,terms)).join('')+'</div>';
+  return h;
+}
+
+function renderTabs(){
+  $('tabs').innerHTML=TABS.map(t=>{
+    const n=t.id==='home'?'':'<span class="n">'+CMDS.filter(c=>c.t===t.id).length+'</span>';
+    return '<a href="#'+t.id+'" data-tab="'+t.id+'"'+(state.tab===t.id?' aria-current="page"':'')+'>'+esc(t.name)+n+'</a>';
+  }).join('');
+}
+function renderHome(){
+  const games=new Set(CMDS.filter(c=>c.t==='games'&&c.g!=='Game setup & control').map(c=>c.gm||c.base)).size;
+  $('stats').innerHTML=[[CMDS.length,'commands'],[TABS.length-1,'topics'],[games,'games'],[CMDS.filter(c=>c.t==='fun').length,'fun interactions']]
+    .map(([n,l])=>'<div><b>'+n+'</b><span>'+l+'</span></div>').join('');
+  $('tabCards').innerHTML=TABS.slice(1).map(t=>{
+    const n=CMDS.filter(c=>c.t===t.id).length;
+    return '<a class="tcard" href="#'+t.id+'"><h3>'+esc(t.name)+'<span>'+n+'</span></h3><p>'+esc(t.blurb)+'</p><div class="subs">'+t.order.map(g=>'<i>'+esc(g)+'</i>').join('')+'</div></a>';
+  }).join('');
+  $('fcount').textContent=CMDS.length;
+}
+function renderTab(){
+  const t=TAB[state.tab], sel=state.grp[t.id]||'all', pf=state.perm;
+  const inTab=CMDS.filter(c=>c.t===t.id);
+  const vis=inTab.filter(c=>pf==='all'||c.p===pf);
+  const perms=new Set(inTab.map(c=>c.p));
+  const permBtns=perms.size>1?'<div class="permf" role="group" aria-label="Who can use it">'+['all','member','staff','admin'].filter(p=>p==='all'||perms.has(p)).map(p=>'<button data-perm="'+p+'" aria-pressed="'+(pf===p)+'">'+(p==='all'?'Everyone':p[0].toUpperCase()+p.slice(1))+'</button>').join('')+'</div>':'';
+  let h='<div class="vhead"><div><h1>'+esc(t.name)+'</h1><p>'+esc(t.blurb)+'</p></div>'+permBtns+'</div>';
+  h+='<div class="chips" role="group" aria-label="Sub-topics"><button data-grp="all" aria-pressed="'+(sel==='all')+'">All<span>'+vis.length+'</span></button>'
+    +t.order.map(g=>{const n=vis.filter(c=>c.g===g).length;return n?'<button data-grp="'+esc(g)+'" aria-pressed="'+(sel===g)+'">'+esc(g)+'<span>'+n+'</span></button>':''}).join('')+'</div>';
+  const groups=t.order.filter(g=>sel==='all'||g===sel);
+  let body='';
+  for(const g of groups){
+    const list=vis.filter(c=>c.g===g);
+    if(!list.length) continue;
+    body+='<section class="grp"><h2>'+esc(g)+' <small>'+list.length+'</small></h2>'+(NOTES[g]?'<p class="gnote">'+esc(NOTES[g])+'</p>':'')+groupBody(list,[])+'</section>';
+  }
+  $('tabView').innerHTML=h+(body||'<div class="empty"><b>Nothing here for that filter</b>Try "Everyone".</div>');
+}
+function renderSearch(){
+  const q=state.q.trim().toLowerCase(), terms=q.split(/\s+/).filter(Boolean);
+  const scopeAll=state.scope==='all'||state.tab==='home';
+  let pool=scopeAll?CMDS:CMDS.filter(c=>c.t===state.tab);
+  const qk=q.replace(/^&/,'');
+  const hits=pool.filter(c=>terms.every(t=>c.s.includes(t.replace(/^&/,''))||c.s.includes(t))).map(c=>{
+    let s=0;
+    if(c.k===qk||c.base===qk) s+=100;
+    else if(c.k.startsWith(qk)) s+=60;
+    if(c.a.some(a=>a.slice(1)===qk)) s+=80;
+    if(c.k.includes(qk)) s+=20;
+    return [s,c];
+  }).sort((a,b)=>b[0]-a[0]).map(x=>x[1]);
+  const where=scopeAll?'all tabs':'"'+TAB[state.tab].name+'"';
+  let h='<div class="vhead"><div><h1>'+hits.length+' result'+(hits.length===1?'':'s')+'</h1><p>for "'+esc(state.q.trim())+'" in '+esc(where)+'</p></div></div>';
+  if(!hits.length){
+    const other=!scopeAll?CMDS.filter(c=>terms.every(t=>c.s.includes(t.replace(/^&/,'')))).length:0;
+    h+='<div class="empty"><b>Dobby sniffed around and found nothing</b>'+(other?'There are '+other+' matches in other tabs. <button class="pill" id="goAll" style="margin-top:12px">Search all tabs</button>':'Try a shorter word, or an alias.')+'</div>';
+  } else if(scopeAll){
+    for(const t of TABS.slice(1)){
+      const list=hits.filter(c=>c.t===t.id);
+      if(list.length) h+='<section class="grp"><h2>'+esc(t.name)+' <small>'+list.length+'</small></h2><div class="grid">'+list.map(c=>card(c,terms,true)).join('')+'</div></section>';
+    }
+  } else h+='<div class="grid">'+hits.map(c=>card(c,terms,true)).join('')+'</div>';
+  $('searchView').innerHTML=h;
+}
+function render(){
+  renderTabs();
+  const searching=state.q.trim().length>0;
+  $('homeView').hidden=$('homeTabs').hidden=searching||state.tab!=='home';
+  $('tabView').hidden=searching||state.tab==='home';
+  $('searchView').hidden=!searching;
+  if(searching) renderSearch(); else if(state.tab!=='home') renderTab();
+  $('scTab').setAttribute('aria-pressed',state.scope==='tab');
+  $('scAll').setAttribute('aria-pressed',state.scope==='all');
+  $('scTab').textContent=state.tab==='home'?'This tab':'In '+TAB[state.tab].name.split(' ')[0];
+  $('q').placeholder=(state.scope==='all'||state.tab==='home')?'Search every command…  ( / )':'Search in '+TAB[state.tab].name+'…  ( / )';
+}
+
+/* ---------- routing & events ---------- */
+function fromHash(){const h=location.hash.slice(1);state.tab=TAB[h]?h:'home';state.perm='all'}
+addEventListener('hashchange',()=>{fromHash();render();scrollTo(0,0)});
+function goto(id){
+  const c=CMDS.find(x=>x.id===id); if(!c) return;
+  state.q='';$('q').value='';state.grp[c.t]=c.g;state.perm='all';
+  if(location.hash.slice(1)!==c.t){history.replaceState(null,'','#'+c.t)}
+  state.tab=c.t;render();
+  requestAnimationFrame(()=>{const el=$(id);if(el){el.scrollIntoView({block:'center',behavior:'smooth'});el.classList.add('flash');setTimeout(()=>el.classList.remove('flash'),1700)}});
+}
+document.addEventListener('click',e=>{
+  const g=e.target.closest('[data-goto]'); if(g){e.preventDefault();goto(g.dataset.goto);return}
+  const cp=e.target.closest('[data-copy]'); if(cp){copy(cp.dataset.copy);return}
+  const gr=e.target.closest('[data-grp]'); if(gr){state.grp[state.tab]=gr.dataset.grp;render();return}
+  const pf=e.target.closest('[data-perm]'); if(pf){state.perm=pf.dataset.perm;render();return}
+  if(e.target.id==='goAll'){state.scope='all';render()}
+});
+let qt;
+$('q').addEventListener('input',e=>{state.q=e.target.value;clearTimeout(qt);qt=setTimeout(render,90)});
+$('q').addEventListener('keydown',e=>{if(e.key==='Escape'){e.target.value='';state.q='';render()}});
+$('scTab').addEventListener('click',()=>{state.scope='tab';render()});
+$('scAll').addEventListener('click',()=>{state.scope='all';render()});
+addEventListener('keydown',e=>{if(e.key==='/'&&document.activeElement!==$('q')&&!/INPUT|TEXTAREA/.test(document.activeElement.tagName)){e.preventDefault();$('q').focus()}});
+
+/* ---------- Dobby ---------- */
+const dog=$('dog'), bubble=$('bubble');
+let socks=store.get('socks',0), mood;
+const THANKS=['A SOCK! Warm, slightly crunchy, perfect. Dobby is the happiest elf in the server.','Another one?! Dobby will build a sock fort.','Mismatched socks are Dobby\'s favourite kind. Thank you!','Sock number {n}. Dobby is a collector now.','So many socks. Dobby will reward you: try <code>&daily</code> for free coins!','Dobby has {n} socks and zero regrets.'];
+const SAD=['No socks? Dobby is not crying. That is sweat. From the eyes.','Fine. Dobby will just wear the sad old one again.','No socks… maybe go earn coins with <code>&work</code> and buy Dobby some?'];
+const POKES=['Woof! That tickles.','Dobby knows {n} commands. Ask him anything with the search bar.','Psst. Press / on your keyboard to search.','Dobby is a very good elf. Dobby is told this often.'];
+function say(html){bubble.innerHTML=html}
+function setMood(m){dog.classList.remove('happy','sad');if(m){void dog.getBBox();dog.classList.add(m)}clearTimeout(mood);mood=setTimeout(()=>dog.classList.remove('happy','sad'),m==='sad'?3500:2200)}
+function sockLine(){$('sockCount').textContent=socks?'Socks given to Dobby: '+socks:'Dobby has no socks yet.'}
+const SOCK_SVG='<svg viewBox="0 0 48 48"><path d="M18 4h14v20l8 8a7 7 0 0 1-10 10L16 30a6 6 0 0 1-2-4V4z" fill="#ff5d8f"/><path d="M18 4h14v7H18z" fill="#fff"/><path d="M14 20h18v5H14z" fill="#ffd34d"/><circle cx="34" cy="38" r="5" fill="#fff" opacity=".9"/></svg>';
+$('giveSock').addEventListener('click',e=>{
+  socks++;store.set('socks',socks);
+  const s=document.createElement('div');s.className='flysock';s.innerHTML=SOCK_SVG;
+  const b=e.currentTarget.getBoundingClientRect(), d=dog.getBoundingClientRect();
+  s.style.left=(b.left+b.width/2-24)+'px';s.style.top=(b.top-10)+'px';document.body.appendChild(s);
+  const dx=d.left+d.width/2-(b.left+b.width/2), dy=d.top+d.height*.5-b.top;
+  requestAnimationFrame(()=>requestAnimationFrame(()=>{s.style.transform='translate('+dx+'px,'+dy+'px) rotate(540deg) scale(.4)';s.style.opacity='0'}));
+  setTimeout(()=>s.remove(),900);
+  setTimeout(()=>{setMood('happy');say(THANKS[Math.min(socks-1,THANKS.length-1)].replace('{n}',socks));sockLine()},500);
+});
+$('noSock').addEventListener('click',()=>{setMood('sad');say(SAD[Math.floor(Math.random()*SAD.length)])});
+function tip(){
+  const pool=CMDS.filter(c=>c.p==='member');const c=pool[Math.floor(Math.random()*pool.length)];
+  setMood('happy');
+  say('Try <code>'+esc('&'+c.k)+'</code>: '+esc(c.d.length>90?c.d.slice(0,88)+'…':c.d)+' <button class="pill" data-goto="'+c.id+'" style="font-size:13px;padding:6px 12px;min-height:32px;margin-left:4px">Show me</button>');
+}
+$('tipBtn').addEventListener('click',tip);
+let pokes=0;
+dog.addEventListener('click',()=>{pokes++;if(pokes%3===0){tip();return}setMood('happy');say(POKES[pokes%POKES.length].replace('{n}',CMDS.length))});
+const pupils=[...dog.querySelectorAll('.pupil')], glints=[...dog.querySelectorAll('.glint')];
+const base=[[142,158],[198,158]];
+addEventListener('pointermove',e=>{
+  if($('homeView').hidden) return;
+  const r=dog.getBoundingClientRect(), sx=340/r.width;
+  pupils.forEach((p,i)=>{
+    const ex=r.left+base[i][0]/sx, ey=r.top+base[i][1]/sx;
+    const a=Math.atan2(e.clientY-ey,e.clientX-ex), dist=Math.min(6,Math.hypot(e.clientX-ex,e.clientY-ey)/30);
+    const x=base[i][0]+Math.cos(a)*dist, y=base[i][1]+Math.sin(a)*dist;
+    p.setAttribute('cx',x);p.setAttribute('cy',y);glints[i].setAttribute('cx',x+4);glints[i].setAttribute('cy',y-5);
+  });
+});
+
+/* ---------- boot ---------- */
+function start(saved){
+  applyTheme();fromHash();renderHome();sockLine();
+  if(saved&&saved.q){state.q=saved.q;$('q').value=saved.q}
+  if(saved&&saved.scope) state.scope=saved.scope;
+  if(saved&&saved.grp) state.grp=saved.grp;
+  render();
+}
+addEventListener('claude:export',e=>e.detail.setRows('#main',CMDS.map(c=>({Topic:TAB[c.t].name,'Sub-topic':c.g,Game:c.gm,Command:c.u,Aliases:c.a.join(', '),'Who can use it':c.p,Description:c.d,Example:c.e}))));
+window.claude?.hot?.snapshot?.(()=>({q:state.q,scope:state.scope,grp:state.grp}));
+window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});
+}
+</script>
+</body>
+</html>
